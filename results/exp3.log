@@ -1,0 +1,13 @@
+  n=  256 bump      W2 mean=0.0377  (32s)
+  n=  256 cos_adv   W2 mean=0.0675  (61s)
+  n=  512 bump      W2 mean=0.0316  (91s)
+  n=  512 cos_adv   W2 mean=0.0564  (124s)
+  n= 1024 bump      W2 mean=0.0273  (155s)
+  n= 1024 cos_adv   W2 mean=0.0385  (188s)
+  n= 2048 bump      W2 mean=0.0291  (226s)
+  n= 2048 cos_adv   W2 mean=0.0485  (261s)
+  n= 4096 bump      W2 mean=0.0271  (320s)
+  n= 4096 cos_adv   W2 mean=0.0515  (377s)
+  fitted slope (benign bump): -0.107
+  fitted slope (adversarial cos): -0.100  (theory: -1/2 = -0.500)
+Exp 3 done in 378s

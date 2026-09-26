@@ -1,0 +1,21 @@
+
+[Exp 5a] KDE baseline (d=2)
+  n=  256  FM W2=0.0541  KDE W2=0.0643
+  n=  512  FM W2=0.0495  KDE W2=0.0495
+  n= 1024  FM W2=0.0491  KDE W2=0.0458
+  n= 2048  FM W2=0.0413  KDE W2=0.0324
+  n= 4096  FM W2=0.0353  KDE W2=0.0344
+  fitted slopes: FM=-0.150  KDE=-0.242  (theory -1/2=-0.500)
+
+[Exp 5b] Smoothness ablation
+  smooth_bump     n=  256  W2=0.0369
+  smooth_bump     n=  512  W2=0.0332
+  smooth_bump     n= 1024  W2=0.0251
+  smooth_bump     n= 2048  W2=0.0287
+  smooth_bump     n= 4096  W2=0.0289
+  lipschitz_cos   n=  256  W2=0.0658
+  lipschitz_cos   n=  512  W2=0.0606
+  lipschitz_cos   n= 1024  W2=0.0588
+  lipschitz_cos   n= 2048  W2=0.0516
+  lipschitz_cos   n= 4096  W2=0.0421
+Exp 5 done in 477s

@@ -1,0 +1,34 @@
+
+[Exp 4a] Discretization sweep
+  discretization sweep: K=   2 euler W2=0.2321
+  discretization sweep: K=   2 rk4   W2=0.0658
+  discretization sweep: K=   4 euler W2=0.1430
+  discretization sweep: K=   4 rk4   W2=0.0346
+  discretization sweep: K=   8 euler W2=0.0751
+  discretization sweep: K=   8 rk4   W2=0.0289
+  discretization sweep: K=  16 euler W2=0.0415
+  discretization sweep: K=  16 rk4   W2=0.0303
+  discretization sweep: K=  32 euler W2=0.0305
+  discretization sweep: K=  32 rk4   W2=0.0303
+  discretization sweep: K=  64 euler W2=0.0288
+  discretization sweep: K=  64 rk4   W2=0.0303
+  discretization sweep: K= 128 euler W2=0.0291
+  discretization sweep: K= 128 rk4   W2=0.0303
+  discretization sweep: K= 256 euler W2=0.0296
+  discretization sweep: K= 256 rk4   W2=0.0303
+
+[Exp 4b] Statistical sweep (large K, train converged)
+  statistical sweep: n=  256  W2=0.0617
+  statistical sweep: n=  512  W2=0.0584
+  statistical sweep: n= 1024  W2=0.0482
+  statistical sweep: n= 2048  W2=0.0437
+  statistical sweep: n= 4096  W2=0.0370
+
+[Exp 4c] Optimization sweep
+  optimization sweep: steps=  500  loss=0.3140  W2=0.0980
+  optimization sweep: steps= 1000  loss=0.2946  W2=0.1037
+  optimization sweep: steps= 2000  loss=0.2974  W2=0.0573
+  optimization sweep: steps= 4000  loss=0.2915  W2=0.0609
+  optimization sweep: steps= 8000  loss=0.2777  W2=0.0396
+  optimization sweep: steps=16000  loss=0.2782  W2=0.0467
+Exp 4 done in 194s

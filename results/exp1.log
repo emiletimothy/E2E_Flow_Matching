@@ -1,0 +1,29 @@
+
+=== d=2  MC floor W2 ~ 0.0155 ===
+  d=2  n=  128  W2 mean=0.0545  std=0.0082  (elapsed 27s)
+  d=2  n=  256  W2 mean=0.0541  std=0.0130  (elapsed 61s)
+  d=2  n=  512  W2 mean=0.0495  std=0.0128  (elapsed 102s)
+  d=2  n= 1024  W2 mean=0.0491  std=0.0014  (elapsed 136s)
+  d=2  n= 2048  W2 mean=0.0413  std=0.0038  (elapsed 172s)
+  d=2  n= 4096  W2 mean=0.0353  std=0.0031  (elapsed 237s)
+
+=== d=3  MC floor W2 ~ 0.0348 ===
+  d=3  n=  128  W2 mean=0.0800  std=0.0061  (elapsed 275s)
+  d=3  n=  256  W2 mean=0.0608  std=0.0132  (elapsed 311s)
+  d=3  n=  512  W2 mean=0.0527  std=0.0117  (elapsed 346s)
+  d=3  n= 1024  W2 mean=0.0637  std=0.0056  (elapsed 376s)
+  d=3  n= 2048  W2 mean=0.0588  std=0.0029  (elapsed 409s)
+  d=3  n= 4096  W2 mean=0.0637  std=0.0102  (elapsed 478s)
+
+=== d=4  MC floor W2 ~ 0.0599 ===
+  d=4  n=  128  W2 mean=0.0998  std=0.0040  (elapsed 502s)
+  d=4  n=  256  W2 mean=0.0963  std=0.0158  (elapsed 534s)
+  d=4  n=  512  W2 mean=0.0928  std=0.0046  (elapsed 564s)
+  d=4  n= 1024  W2 mean=0.0944  std=0.0154  (elapsed 594s)
+  d=4  n= 2048  W2 mean=0.0885  std=0.0059  (elapsed 626s)
+  d=4  n= 4096  W2 mean=0.0869  std=0.0114  (elapsed 680s)
+  fitted slope at d=2: -0.123  (theory: -1/2 = -0.500)
+  fitted slope at d=3: -0.043  (theory: -1/3 = -0.333)
+  fitted slope at d=4: -0.038  (theory: -1/4 = -0.250)
+
+Exp 1 done in 680s. Output in /Users/emile/Documents/flow_matching_full_experiments/experiments/../results/exp1

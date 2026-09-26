@@ -1,0 +1,10 @@
+MC floor: 0.0267
+  hidden=128 depth=4 steps= 3000  loss=0.2832  W2=0.0683  (4.6s)
+  hidden=128 depth=4 steps= 8000  loss=0.2822  W2=0.0415  (9.8s)
+  hidden=128 depth=4 steps=15000  loss=0.2809  W2=0.0396  (15.6s)
+  hidden=256 depth=5 steps= 3000  loss=0.2904  W2=0.0550  (7.8s)
+  hidden=256 depth=5 steps= 8000  loss=0.2857  W2=0.0761  (17.7s)
+  hidden=256 depth=5 steps=15000  loss=0.2866  W2=0.0696  (31.5s)
+  hidden=384 depth=6 steps= 3000  loss=0.2891  W2=0.0648  (13.6s)
+  hidden=384 depth=6 steps= 8000  loss=0.2840  W2=0.0644  (30.4s)
+  hidden=384 depth=6 steps=15000  loss=0.2847  W2=0.0412  (54.7s)
