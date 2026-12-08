@@ -1,6 +1,6 @@
 # Verifying the $O(n^{-1/d})$ Error Bound for Flow Matching
 
-Small-scale experiments testing the worst-case bound
+We provide small-scale experiments for testing the worst-case bound
 
 $$W_2(\hat\mu_n, \mu) = O(n^{-1/d})$$
 
